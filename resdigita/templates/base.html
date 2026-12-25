@@ -34,6 +34,7 @@
         {% endblock extra_css %}
     </head>
     <body class="{% block body_class %}{% endblock body_class %} bg-slate-900 text-gray-100">
+        {% if "resdigita.com" in request.get_host %}{% include "includes/lien_org.html" %}{% endif %}
         {% include "includes/header.html" %}
         {# Add a unique identifier: #}
         {# Wrap your block content  within a <main> HTML5 tag: #}
