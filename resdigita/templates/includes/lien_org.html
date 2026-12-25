@@ -1,0 +1,6 @@
+{# Lien bien visible vers resdigita.org. Styles en ligne : la feuille Tailwind est pré-compilée. #}
+<a href="https://www.resdigita.org/"
+   style="display:block;text-align:center;padding:0.9rem 1rem;background:#22d3ee;color:#0f172a;font-weight:700;font-size:1.125rem;line-height:1.4">
+    {% if LANGUAGE_CODE|slice:":2" == "fr" %}Vous cherchez les outils de l’association ? Allez sur{% else %}Looking for the association’s tools? Go to{% endif %}
+    <span style="text-decoration:underline;white-space:nowrap">resdigita.org →</span>
+</a>
